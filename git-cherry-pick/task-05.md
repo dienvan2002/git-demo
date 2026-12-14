@@ -1,1 +1,1 @@
-tinh nang 5
+tinh nang 5 + 6
